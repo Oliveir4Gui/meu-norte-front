@@ -42,3 +42,8 @@ next-env.d.ts
 
 # IDE / AI tooling
 .claude/
+
+# Playwright
+/playwright-report/
+/test-results/
+/playwright/.cache/
